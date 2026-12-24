@@ -1,0 +1,1775 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Neurofisio Agenda//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neurofisio Agenda 2027
+NAME:Neurofisio Agenda 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:candanchu-inscripcion-20261230@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Cierra la inscripción: VIII Curso de Fisiopatología del Sueño
+DESCRIPTION:VIII Curso de Fisiopatología del Sueño\nGratis para socios de
+  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Dentro
+  de la XLII Reunión Neurofisiológica de Invierno.\nConfirma siempre en l
+ a web oficial: https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-s
+ ueno-edicion-2027.html
+URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
+ -2027.html
+TRANSP:TRANSPARENT
+LOCATION:Candanchú (Huesca)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la inscripción: VIII Curso de Fisiopatología del Sueñ
+ o
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la inscripción: VIII Curso de Fisiopatología del Sueñ
+ o
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:candanchu@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:VIII Curso de Fisiopatología del Sueño
+DESCRIPTION:VIII Curso de Fisiopatología del Sueño\nGratis para socios de
+  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Dentro
+  de la XLII Reunión Neurofisiológica de Invierno.\nConfirma siempre en l
+ a web oficial: https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-s
+ ueno-edicion-2027.html
+URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
+ -2027.html
+TRANSP:TRANSPARENT
+LOCATION:Candanchú (Huesca)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VIII Curso de Fisiopatología del Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ses-inscripcion-20270115@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Termina la inscripción anticipada: XXXV Reunión Anual de la Socie
+ dad Española de Sueño
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
+ o de comunicaciones cerró el 10 de noviembre.\nConfirma siempre en la web
+  oficial: https://congreso-ses.com/SES2027
+URL:https://congreso-ses.com/SES2027
+TRANSP:TRANSPARENT
+LOCATION:Logroño
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: XXXV Reunión Anual de la S
+ ociedad Española de Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: XXXV Reunión Anual de la S
+ ociedad Española de Sueño
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ses-inscripcion-20270217@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Inscripción obligatoria si presentas trabajo: XXXV Reunión Anual 
+ de la Sociedad Española de Sueño
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
+ o de comunicaciones cerró el 10 de noviembre.\nConfirma siempre en la web
+  oficial: https://congreso-ses.com/SES2027
+URL:https://congreso-ses.com/SES2027
+TRANSP:TRANSPARENT
+LOCATION:Logroño
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inscripción obligatoria si presentas trabajo: XXXV Reunión An
+ ual de la Sociedad Española de Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inscripción obligatoria si presentas trabajo: XXXV Reunión An
+ ual de la Sociedad Española de Sueño
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ses@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:XXXV Reunión Anual de la Sociedad Española de Sueño
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
+ o de comunicaciones cerró el 10 de noviembre.\nConfirma siempre en la web
+  oficial: https://congreso-ses.com/SES2027
+URL:https://congreso-ses.com/SES2027
+TRANSP:TRANSPARENT
+LOCATION:Logroño
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-abre-20270131@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurofisio
+ logía Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurof
+ isiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurof
+ isiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-abre-20270201@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo de Ne
+ urofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo d
+ e Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo d
+ e Neurofisiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-resumen-20270401@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de Neu
+ rofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de
+  Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de
+  Neurofisiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-inscripcion-20270719@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Termina la inscripción anticipada: ECCN 2027\, Congreso Europeo de
+  Neurofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: ECCN 2027\, Congreso Europe
+ o de Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: ECCN 2027\, Congreso Europe
+ o de Neurofisiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vision@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:XV Curso de Electrofisiología de la Visión
+DESCRIPTION:XV Curso de Electrofisiología de la Visión\nGratis\n50 plazas
+ . No indica fecha límite: conviene pedirla pronto.\nConfirma siempre en l
+ a web oficial: https://www.neurofisiologiaclinicavm.org/
+URL:https://www.neurofisiologiaclinicavm.org/
+TRANSP:TRANSPARENT
+LOCATION:Hospital de Manises (Valencia)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XV Curso de Electrofisiología de la Visión
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epiped@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENEP)
+DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
+ P)\nComprueba en su web el plazo de inscripción: las fechas que muestra n
+ o son claras.\nConfirma siempre en la web oficial: https://grupoepilepsias
+ enep.com/
+URL:https://grupoepilepsiasenep.com/
+TRANSP:TRANSPARENT
+LOCATION:Barcelona y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
+ P)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ninojesus@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Jornada Sueño y Epilepsia en Población Infantil
+DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil\nResidentes 1
+ 15 €\; general 165 €\nPlazas limitadas\, sin fecha límite publicada. 
+ Se tramita en Formación Sanidad Madrid.\nConfirma siempre en la web ofici
+ al: https://www.neurofisiologiaclinicavm.org/
+URL:https://www.neurofisiologiaclinicavm.org/
+TRANSP:TRANSPARENT
+LOCATION:Hospital Niño Jesús\, Madrid
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:criticos@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:2.º Curso de EEG en Pacientes Críticos
+DESCRIPTION:2.º Curso de EEG en Pacientes Críticos\n70 € socios de la S
+ ENFC\; 150 € no socios\nLa SENFC lo marca como «actividad completa»: p
+ arece lleno. Pregunta por lista de espera en cursoeegryc@gmail.com.\nConfi
+ rma siempre en la web oficial: https://neurofisiologia.com.es/cursos/
+URL:https://neurofisiologia.com.es/cursos/
+TRANSP:TRANSPARENT
+LOCATION:Hospital Ramón y Cajal\, Madrid
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2.º Curso de EEG en Pacientes Críticos
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:senep-resumen-20270210@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Cierra el envío de comunicaciones: XLIX Reunión Anual de la SENEP
+  (neurología pediátrica)
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
+ irma siempre en la web oficial: https://congresosenep.es/
+URL:https://congresosenep.es/
+TRANSP:TRANSPARENT
+LOCATION:Valencia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de comunicaciones: XLIX Reunión Anual de la S
+ ENEP (neurología pediátrica)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de comunicaciones: XLIX Reunión Anual de la S
+ ENEP (neurología pediátrica)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:senep-inscripcion-20270228@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Termina la inscripción reducida: XLIX Reunión Anual de la SENEP (
+ neurología pediátrica)
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
+ irma siempre en la web oficial: https://congresosenep.es/
+URL:https://congresosenep.es/
+TRANSP:TRANSPARENT
+LOCATION:Valencia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción reducida: XLIX Reunión Anual de la SEN
+ EP (neurología pediátrica)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción reducida: XLIX Reunión Anual de la SEN
+ EP (neurología pediátrica)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:senep@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:XLIX Reunión Anual de la SENEP (neurología pediátrica)
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
+ irma siempre en la web oficial: https://congresosenep.es/
+URL:https://congresosenep.es/
+TRANSP:TRANSPARENT
+LOCATION:Valencia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brno@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:16.ª Escuela ILAE de evaluación prequirúrgica de la epilepsia
+DESCRIPTION:16.ª Escuela ILAE de evaluación prequirúrgica de la epilepsi
+ a\nConfirma siempre en la web oficial: https://www.ilae.org/congresses
+URL:https://www.ilae.org/congresses
+TRANSP:TRANSPARENT
+LOCATION:Brno\, Chequia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:16.ª Escuela ILAE de evaluación prequirúrgica de la epilepsi
+ a
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mayo@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270221
+SUMMARY:Mayo Clinic: EMG\, ecografía neuromuscular y EEG
+DESCRIPTION:Mayo Clinic: EMG\, ecografía neuromuscular y EEG\nConfirma sie
+ mpre en la web oficial: https://ce.mayo.edu/emgeeg2027
+URL:https://ce.mayo.edu/emgeeg2027
+TRANSP:TRANSPARENT
+LOCATION:Amelia Island\, Florida
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mayo Clinic: EMG\, ecografía neuromuscular y EEG
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acns-inscripcion-20270225@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Termina la inscripción anticipada: ACNS\, reunión anual y cursos
+DESCRIPTION:ACNS\, reunión anual y cursos\nOtras páginas aún dicen del 4
+  al 7 de marzo. Aquí van las fechas de su página de inscripción.\nConfi
+ rma siempre en la web oficial: https://www.acns.org/meetings/annual-meetin
+ g-and-courses/2027-annual-meeting--courses/registration
+URL:https://www.acns.org/meetings/annual-meeting-and-courses/2027-annual-me
+ eting--courses/registration
+TRANSP:TRANSPARENT
+LOCATION:Seattle\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: ACNS\, reunión anual y cur
+ sos
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: ACNS\, reunión anual y cur
+ sos
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acns@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270310
+SUMMARY:ACNS\, reunión anual y cursos
+DESCRIPTION:ACNS\, reunión anual y cursos\nOtras páginas aún dicen del 4
+  al 7 de marzo. Aquí van las fechas de su página de inscripción.\nConfi
+ rma siempre en la web oficial: https://www.acns.org/meetings/annual-meetin
+ g-and-courses/2027-annual-meeting--courses/registration
+URL:https://www.acns.org/meetings/annual-meeting-and-courses/2027-annual-me
+ eting--courses/registration
+TRANSP:TRANSPARENT
+LOCATION:Seattle\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACNS\, reunión anual y cursos
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ultraemg@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:AANEM UltraEMG
+DESCRIPTION:AANEM UltraEMG\nConfirma siempre en la web oficial: https://www
+ .aanem.org/meetings/future-annual-meetings
+URL:https://www.aanem.org/meetings/future-annual-meetings
+TRANSP:TRANSPARENT
+LOCATION:Fort Lauderdale\, Florida
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AANEM UltraEMG
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:basel@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:Reunión trinacional de epileptología (Alemania\, Austria y Suiza)
+DESCRIPTION:Reunión trinacional de epileptología (Alemania\, Austria y Su
+ iza)\nConfirma siempre en la web oficial: https://www.ilae.org/congresses
+URL:https://www.ilae.org/congresses
+TRANSP:TRANSPARENT
+LOCATION:Basilea\, Suiza
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reunión trinacional de epileptología (Alemania\, Austria y Su
+ iza)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dgkn@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:DGKN 2027\, congreso alemán de neurofisiología clínica
+DESCRIPTION:DGKN 2027\, congreso alemán de neurofisiología clínica\nConf
+ irma siempre en la web oficial: https://dgn.m-anage.com/Home/Index/Event/d
+ gkn27/de-DE
+URL:https://dgn.m-anage.com/Home/Index/Event/dgkn27/de-DE
+TRANSP:TRANSPARENT
+LOCATION:Augsburgo\, Alemania
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DGKN 2027\, congreso alemán de neurofisiología clínica
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eeg1@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270324
+SUMMARY:9.ª Escuela ILAE: EEG en el primer año de vida
+DESCRIPTION:9.ª Escuela ILAE: EEG en el primer año de vida\nConfirma siem
+ pre en la web oficial: https://www.ilae.org/congresses
+URL:https://www.ilae.org/congresses
+TRANSP:TRANSPARENT
+LOCATION:Santiago de Chile
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:9.ª Escuela ILAE: EEG en el primer año de vida
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:struct@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:4.º Congreso de Epilepsia Estructural y Crisis Sintomáticas
+DESCRIPTION:4.º Congreso de Epilepsia Estructural y Crisis Sintomáticas\n
+ Confirma siempre en la web oficial: https://www.ilae.org/congresses
+URL:https://www.ilae.org/congresses
+TRANSP:TRANSPARENT
+LOCATION:Gotemburgo\, Suecia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:4.º Congreso de Epilepsia Estructural y Crisis Sintomáticas
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bscn-inscripcion-20270115@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deja de ser reembolsable: 12.º Curso trienal de la BSCN
+DESCRIPTION:12.º Curso trienal de la BSCN\n850 £ residentes socios de la 
+ BSCN\nTambién se puede seguir en línea.\nConfirma siempre en la web ofic
+ ial: https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
+URL:https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
+TRANSP:TRANSPARENT
+LOCATION:Clare College\, Cambridge
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deja de ser reembolsable: 12.º Curso trienal de la BSCN
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deja de ser reembolsable: 12.º Curso trienal de la BSCN
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bscn-inscripcion-20270312@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Cierra la inscripción: 12.º Curso trienal de la BSCN
+DESCRIPTION:12.º Curso trienal de la BSCN\n850 £ residentes socios de la 
+ BSCN\nTambién se puede seguir en línea.\nConfirma siempre en la web ofic
+ ial: https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
+URL:https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
+TRANSP:TRANSPARENT
+LOCATION:Clare College\, Cambridge
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la inscripción: 12.º Curso trienal de la BSCN
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la inscripción: 12.º Curso trienal de la BSCN
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bscn@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:12.º Curso trienal de la BSCN
+DESCRIPTION:12.º Curso trienal de la BSCN\n850 £ residentes socios de la 
+ BSCN\nTambién se puede seguir en línea.\nConfirma siempre en la web ofic
+ ial: https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
+URL:https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
+TRANSP:TRANSPARENT
+LOCATION:Clare College\, Cambridge
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:12.º Curso trienal de la BSCN
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sinc@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:71.º Congreso de la sociedad italiana (SINC)
+DESCRIPTION:71.º Congreso de la sociedad italiana (SINC)\nConfirma siempre
+  en la web oficial: https://sinc-italia.it
+URL:https://sinc-italia.it
+TRANSP:TRANSPARENT
+LOCATION:Catania\, Italia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:71.º Congreso de la sociedad italiana (SINC)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sleep-resumen-20270315@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Cierran los resúmenes de última hora: SLEEP 2027
+DESCRIPTION:SLEEP 2027\nLa inscripción se abre en enero.\nConfirma siempre
+  en la web oficial: https://www.sleepmeeting.org/
+URL:https://www.sleepmeeting.org/
+TRANSP:TRANSPARENT
+LOCATION:Denver\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes de última hora: SLEEP 2027
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes de última hora: SLEEP 2027
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sleep@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270610
+SUMMARY:SLEEP 2027
+DESCRIPTION:SLEEP 2027\nLa inscripción se abre en enero.\nConfirma siempre
+  en la web oficial: https://www.sleepmeeting.org/
+URL:https://www.sleepmeeting.org/
+TRANSP:TRANSPARENT
+LOCATION:Denver\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SLEEP 2027
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ean-resumen-20270114@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cierra el envío de resúmenes: EAN 2027\, Academia Europea de Neur
+ ología
+DESCRIPTION:EAN 2027\, Academia Europea de Neurología\nConfirma siempre en
+  la web oficial: https://www.ean.org/congress2027/
+URL:https://www.ean.org/congress2027/
+TRANSP:TRANSPARENT
+LOCATION:Gotemburgo\, Suecia\, y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: EAN 2027\, Academia Europea de 
+ Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: EAN 2027\, Academia Europea de 
+ Neurología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ean-inscripcion-20270414@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Termina la inscripción anticipada: EAN 2027\, Academia Europea de 
+ Neurología
+DESCRIPTION:EAN 2027\, Academia Europea de Neurología\nConfirma siempre en
+  la web oficial: https://www.ean.org/congress2027/
+URL:https://www.ean.org/congress2027/
+TRANSP:TRANSPARENT
+LOCATION:Gotemburgo\, Suecia\, y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: EAN 2027\, Academia Europea
+  de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: EAN 2027\, Academia Europea
+  de Neurología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ean-resumen-20270505@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Cierran los resúmenes de última hora: EAN 2027\, Academia Europea
+  de Neurología
+DESCRIPTION:EAN 2027\, Academia Europea de Neurología\nConfirma siempre en
+  la web oficial: https://www.ean.org/congress2027/
+URL:https://www.ean.org/congress2027/
+TRANSP:TRANSPARENT
+LOCATION:Gotemburgo\, Suecia\, y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes de última hora: EAN 2027\, Academia Eur
+ opea de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes de última hora: EAN 2027\, Academia Eur
+ opea de Neurología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ean@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270616
+SUMMARY:EAN 2027\, Academia Europea de Neurología
+DESCRIPTION:EAN 2027\, Academia Europea de Neurología\nConfirma siempre en
+  la web oficial: https://www.ean.org/congress2027/
+URL:https://www.ean.org/congress2027/
+TRANSP:TRANSPARENT
+LOCATION:Gotemburgo\, Suecia\, y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EAN 2027\, Academia Europea de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:servolo@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270731
+SUMMARY:23.º Curso avanzado de epilepsia de San Servolo
+DESCRIPTION:23.º Curso avanzado de epilepsia de San Servolo\nConfirma siem
+ pre en la web oficial: https://www.ilae.org/congresses
+URL:https://www.ilae.org/congresses
+TRANSP:TRANSPARENT
+LOCATION:Venecia\, Italia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:23.º Curso avanzado de epilepsia de San Servolo
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ictals@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:ICTALS\, tecnología y análisis de crisis
+DESCRIPTION:ICTALS\, tecnología y análisis de crisis\nDías exactos por c
+ onfirmar. Trata IA y detección de crisis.\nConfirma siempre en la web ofi
+ cial: https://www.ilae.org/congresses
+URL:https://www.ilae.org/congresses
+TRANSP:TRANSPARENT
+LOCATION:Newcastle\, Reino Unido
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICTALS\, tecnología y análisis de crisis
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iec-resumen-20270129@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cierra el envío de resúmenes: 37.º Congreso Internacional de Epi
+ lepsia (ILAE)
+DESCRIPTION:37.º Congreso Internacional de Epilepsia (ILAE)\nHay bolsas de
+  ayuda para inscripción y viaje.\nConfirma siempre en la web oficial: htt
+ ps://www.ilae.org/congresses/37th-international-epilepsy-congress
+URL:https://www.ilae.org/congresses/37th-international-epilepsy-congress
+TRANSP:TRANSPARENT
+LOCATION:Ámsterdam
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 37.º Congreso Internacional de
+  Epilepsia (ILAE)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 37.º Congreso Internacional de
+  Epilepsia (ILAE)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iec-inscripcion-20270430@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Termina la inscripción anticipada: 37.º Congreso Internacional de
+  Epilepsia (ILAE)
+DESCRIPTION:37.º Congreso Internacional de Epilepsia (ILAE)\nHay bolsas de
+  ayuda para inscripción y viaje.\nConfirma siempre en la web oficial: htt
+ ps://www.ilae.org/congresses/37th-international-epilepsy-congress
+URL:https://www.ilae.org/congresses/37th-international-epilepsy-congress
+TRANSP:TRANSPARENT
+LOCATION:Ámsterdam
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 37.º Congreso Internaciona
+ l de Epilepsia (ILAE)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 37.º Congreso Internaciona
+ l de Epilepsia (ILAE)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iec@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270902
+SUMMARY:37.º Congreso Internacional de Epilepsia (ILAE)
+DESCRIPTION:37.º Congreso Internacional de Epilepsia (ILAE)\nHay bolsas de
+  ayuda para inscripción y viaje.\nConfirma siempre en la web oficial: htt
+ ps://www.ilae.org/congresses/37th-international-epilepsy-congress
+URL:https://www.ilae.org/congresses/37th-international-epilepsy-congress
+TRANSP:TRANSPARENT
+LOCATION:Ámsterdam
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:37.º Congreso Internacional de Epilepsia (ILAE)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wsleep-resumen-20270120@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Resúmenes con revisión rápida: World Sleep 2027
+DESCRIPTION:World Sleep 2027\nConfirma siempre en la web oficial: https://w
+ orldsleepcongress.com/
+URL:https://worldsleepcongress.com/
+TRANSP:TRANSPARENT
+LOCATION:Montreal\, Canadá
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Resúmenes con revisión rápida: World Sleep 2027
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Resúmenes con revisión rápida: World Sleep 2027
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wsleep-resumen-20270515@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Cierran los resúmenes para oral: World Sleep 2027
+DESCRIPTION:World Sleep 2027\nConfirma siempre en la web oficial: https://w
+ orldsleepcongress.com/
+URL:https://worldsleepcongress.com/
+TRANSP:TRANSPARENT
+LOCATION:Montreal\, Canadá
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes para oral: World Sleep 2027
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes para oral: World Sleep 2027
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wsleep-resumen-20270715@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Cierran los resúmenes para póster: World Sleep 2027
+DESCRIPTION:World Sleep 2027\nConfirma siempre en la web oficial: https://w
+ orldsleepcongress.com/
+URL:https://worldsleepcongress.com/
+TRANSP:TRANSPARENT
+LOCATION:Montreal\, Canadá
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes para póster: World Sleep 2027
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierran los resúmenes para póster: World Sleep 2027
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wsleep@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270916
+SUMMARY:World Sleep 2027
+DESCRIPTION:World Sleep 2027\nConfirma siempre en la web oficial: https://w
+ orldsleepcongress.com/
+URL:https://worldsleepcongress.com/
+TRANSP:TRANSPARENT
+LOCATION:Montreal\, Canadá
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:World Sleep 2027
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:latam@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:Congreso del capítulo latinoamericano de la IFCN
+DESCRIPTION:Congreso del capítulo latinoamericano de la IFCN\nConfirma sie
+ mpre en la web oficial: https://www.ifcn.info/meetings-and-events/calendar
+URL:https://www.ifcn.info/meetings-and-events/calendar
+TRANSP:TRANSPARENT
+LOCATION:Buenos Aires
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congreso del capítulo latinoamericano de la IFCN
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pedemg@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:15.º Congreso Internacional de EMG Pediátrica
+DESCRIPTION:15.º Congreso Internacional de EMG Pediátrica\nPlazos aún si
+ n publicar.\nConfirma siempre en la web oficial: https://www.bscn.org.uk/e
+ vent-details.aspx?Group=events&id=106
+URL:https://www.bscn.org.uk/event-details.aspx?Group=events&id=106
+TRANSP:TRANSPARENT
+LOCATION:Clare College\, Cambridge
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15.º Congreso Internacional de EMG Pediátrica
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aanem-abre-20270101@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Se abre el envío de resúmenes: AANEM\, reunión anual
+DESCRIPTION:AANEM\, reunión anual\nConfirma siempre en la web oficial: htt
+ ps://www.aanem.org/meetings/annual-meeting
+URL:https://www.aanem.org/meetings/annual-meeting
+TRANSP:TRANSPARENT
+LOCATION:San Antonio\, Texas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre el envío de resúmenes: AANEM\, reunión anual
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre el envío de resúmenes: AANEM\, reunión anual
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aanem-resumen-20270315@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Cierra el envío de resúmenes: AANEM\, reunión anual
+DESCRIPTION:AANEM\, reunión anual\nConfirma siempre en la web oficial: htt
+ ps://www.aanem.org/meetings/annual-meeting
+URL:https://www.aanem.org/meetings/annual-meeting
+TRANSP:TRANSPARENT
+LOCATION:San Antonio\, Texas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: AANEM\, reunión anual
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: AANEM\, reunión anual
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aanem@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:AANEM\, reunión anual
+DESCRIPTION:AANEM\, reunión anual\nConfirma siempre en la web oficial: htt
+ ps://www.aanem.org/meetings/annual-meeting
+URL:https://www.aanem.org/meetings/annual-meeting
+TRANSP:TRANSPARENT
+LOCATION:San Antonio\, Texas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AANEM\, reunión anual
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:status-resumen-20270111@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Cierra el envío de resúmenes: 10.º Coloquio Londres-Innsbruck so
+ bre estado epiléptico
+DESCRIPTION:10.º Coloquio Londres-Innsbruck sobre estado epiléptico\nTamb
+ ién en línea. Muy ligado al EEG de UCI y al continuo ictal-interictal.\n
+ Confirma siempre en la web oficial: https://statusepilepticus.eu/
+URL:https://statusepilepticus.eu/
+TRANSP:TRANSPARENT
+LOCATION:Billrothhaus\, Viena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 10.º Coloquio Londres-Innsbruc
+ k sobre estado epiléptico
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 10.º Coloquio Londres-Innsbruc
+ k sobre estado epiléptico
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:status-inscripcion-20270205@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Termina la inscripción anticipada: 10.º Coloquio Londres-Innsbruc
+ k sobre estado epiléptico
+DESCRIPTION:10.º Coloquio Londres-Innsbruck sobre estado epiléptico\nTamb
+ ién en línea. Muy ligado al EEG de UCI y al continuo ictal-interictal.\n
+ Confirma siempre en la web oficial: https://statusepilepticus.eu/
+URL:https://statusepilepticus.eu/
+TRANSP:TRANSPARENT
+LOCATION:Billrothhaus\, Viena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 10.º Coloquio Londres-Inns
+ bruck sobre estado epiléptico
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 10.º Coloquio Londres-Inns
+ bruck sobre estado epiléptico
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:status@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:10.º Coloquio Londres-Innsbruck sobre estado epiléptico
+DESCRIPTION:10.º Coloquio Londres-Innsbruck sobre estado epiléptico\nTamb
+ ién en línea. Muy ligado al EEG de UCI y al continuo ictal-interictal.\n
+ Confirma siempre en la web oficial: https://statusepilepticus.eu/
+URL:https://statusepilepticus.eu/
+TRANSP:TRANSPARENT
+LOCATION:Billrothhaus\, Viena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10.º Coloquio Londres-Innsbruck sobre estado epiléptico
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sbreath-inscripcion-20270127@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Termina la inscripción anticipada: Sleep and Breathing 2027 (ERS y
+  ESRS)
+DESCRIPTION:Sleep and Breathing 2027 (ERS y ESRS)\n495 € socios de ERS o 
+ ESRS\; 710 € no socios\; en línea desde 250 €. Hay tarifas reducidas\
+ nEl 31 de marzo hay un taller sobre lectura de polisomnografía con IA.\nC
+ onfirma siempre en la web oficial: https://channel.ersnet.org/hp-536-1-reg
+ istration
+URL:https://channel.ersnet.org/hp-536-1-registration
+TRANSP:TRANSPARENT
+LOCATION:Amberes\, Bélgica\, y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: Sleep and Breathing 2027 (E
+ RS y ESRS)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: Sleep and Breathing 2027 (E
+ RS y ESRS)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sbreath@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:Sleep and Breathing 2027 (ERS y ESRS)
+DESCRIPTION:Sleep and Breathing 2027 (ERS y ESRS)\n495 € socios de ERS o 
+ ESRS\; 710 € no socios\; en línea desde 250 €. Hay tarifas reducidas\
+ nEl 31 de marzo hay un taller sobre lectura de polisomnografía con IA.\nC
+ onfirma siempre en la web oficial: https://channel.ersnet.org/hp-536-1-reg
+ istration
+URL:https://channel.ersnet.org/hp-536-1-registration
+TRANSP:TRANSPARENT
+LOCATION:Amberes\, Bélgica\, y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sleep and Breathing 2027 (ERS y ESRS)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epns-inscripcion-20270223@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Termina la inscripción anticipada: 17.º Congreso Europeo de Neuro
+ logía Pediátrica (EPNS)
+DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)\nEl pl
+ azo de resúmenes ya cerró.\nConfirma siempre en la web oficial: https://
+ www.epns.info/
+URL:https://www.epns.info/
+TRANSP:TRANSPARENT
+LOCATION:Barcelona\, CCIB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 17.º Congreso Europeo de N
+ eurología Pediátrica (EPNS)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 17.º Congreso Europeo de N
+ eurología Pediátrica (EPNS)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epns@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270411
+SUMMARY:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
+DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)\nEl pl
+ azo de resúmenes ya cerró.\nConfirma siempre en la web oficial: https://
+ www.epns.info/
+URL:https://www.epns.info/
+TRANSP:TRANSPARENT
+LOCATION:Barcelona\, CCIB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bstim@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:7.º Congreso Internacional de Estimulación Cerebral
+DESCRIPTION:7.º Congreso Internacional de Estimulación Cerebral\nEl plazo
+  de resúmenes ya cerró.\nConfirma siempre en la web oficial: https://www
+ .elsevier.com/events/conferences/all/international-brain-stimulation-confe
+ rence
+URL:https://www.elsevier.com/events/conferences/all/international-brain-sti
+ mulation-conference
+TRANSP:TRANSPARENT
+LOCATION:Lyon\, Francia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:7.º Congreso Internacional de Estimulación Cerebral
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-inscripcion-20270204@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Termina la tarifa más barata: AAN\, Academia Estadounidense de Neu
+ rología
+DESCRIPTION:AAN\, Academia Estadounidense de Neurología\nTiene sesiones pr
+ opias de EEG y de EMG. El plazo general de resúmenes ya cerró.\nConfirma
+  siempre en la web oficial: https://www.aan.com/events/annual-meeting/regi
+ stration
+URL:https://www.aan.com/events/annual-meeting/registration
+TRANSP:TRANSPARENT
+LOCATION:Washington y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la tarifa más barata: AAN\, Academia Estadounidense de
+  Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la tarifa más barata: AAN\, Academia Estadounidense de
+  Neurología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan-inscripcion-20270401@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Termina la segunda tarifa: AAN\, Academia Estadounidense de Neurolo
+ gía
+DESCRIPTION:AAN\, Academia Estadounidense de Neurología\nTiene sesiones pr
+ opias de EEG y de EMG. El plazo general de resúmenes ya cerró.\nConfirma
+  siempre en la web oficial: https://www.aan.com/events/annual-meeting/regi
+ stration
+URL:https://www.aan.com/events/annual-meeting/registration
+TRANSP:TRANSPARENT
+LOCATION:Washington y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la segunda tarifa: AAN\, Academia Estadounidense de Neu
+ rología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la segunda tarifa: AAN\, Academia Estadounidense de Neu
+ rología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aan@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:AAN\, Academia Estadounidense de Neurología
+DESCRIPTION:AAN\, Academia Estadounidense de Neurología\nTiene sesiones pr
+ opias de EEG y de EMG. El plazo general de resúmenes ya cerró.\nConfirma
+  siempre en la web oficial: https://www.aan.com/events/annual-meeting/regi
+ stration
+URL:https://www.aan.com/events/annual-meeting/registration
+TRANSP:TRANSPARENT
+LOCATION:Washington y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AAN\, Academia Estadounidense de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pns-abre-20270114@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Se abre la inscripción: PNS\, Sociedad del Nervio Periférico
+DESCRIPTION:PNS\, Sociedad del Nervio Periférico\nLa fecha de la tarifa an
+ ticipada no está clara en su web. El plazo de resúmenes ya cerró.\nConf
+ irma siempre en la web oficial: https://pnsociety.com/meetings/future-meet
+ ings/
+URL:https://pnsociety.com/meetings/future-meetings/
+TRANSP:TRANSPARENT
+LOCATION:Chicago\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la inscripción: PNS\, Sociedad del Nervio Periférico
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la inscripción: PNS\, Sociedad del Nervio Periférico
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pns@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270512
+SUMMARY:PNS\, Sociedad del Nervio Periférico
+DESCRIPTION:PNS\, Sociedad del Nervio Periférico\nLa fecha de la tarifa an
+ ticipada no está clara en su web. El plazo de resúmenes ya cerró.\nConf
+ irma siempre en la web oficial: https://pnsociety.com/meetings/future-meet
+ ings/
+URL:https://pnsociety.com/meetings/future-meetings/
+TRANSP:TRANSPARENT
+LOCATION:Chicago\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PNS\, Sociedad del Nervio Periférico
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asnm@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:ASNM\, monitorización neurofisiológica
+DESCRIPTION:ASNM\, monitorización neurofisiológica\nConfirma siempre en l
+ a web oficial: https://asnm.org/2027-annual-meeting/
+URL:https://asnm.org/2027-annual-meeting/
+TRANSP:TRANSPARENT
+LOCATION:Austin\, Texas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASNM\, monitorización neurofisiológica
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icnmd-resumen-20270122@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Cierra el envío de resúmenes: 20.º Congreso Internacional de Enf
+ ermedades Neuromusculares
+DESCRIPTION:20.º Congreso Internacional de Enfermedades Neuromusculares\nC
+ onfirma siempre en la web oficial: https://icnmd.org/
+URL:https://icnmd.org/
+TRANSP:TRANSPARENT
+LOCATION:Chiba\, Japón
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 20.º Congreso Internacional de
+  Enfermedades Neuromusculares
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 20.º Congreso Internacional de
+  Enfermedades Neuromusculares
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icnmd@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:20.º Congreso Internacional de Enfermedades Neuromusculares
+DESCRIPTION:20.º Congreso Internacional de Enfermedades Neuromusculares\nC
+ onfirma siempre en la web oficial: https://icnmd.org/
+URL:https://icnmd.org/
+TRANSP:TRANSPARENT
+LOCATION:Chiba\, Japón
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:20.º Congreso Internacional de Enfermedades Neuromusculares
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mds-resumen-20270315@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Cierra el envío de resúmenes: Congreso Internacional de Párkinso
+ n y Trastornos del Movimiento
+DESCRIPTION:Congreso Internacional de Párkinson y Trastornos del Movimient
+ o\nConfirma siempre en la web oficial: https://www.mdscongress.org/
+URL:https://www.mdscongress.org/
+TRANSP:TRANSPARENT
+LOCATION:Ámsterdam
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: Congreso Internacional de Párk
+ inson y Trastornos del Movimiento
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: Congreso Internacional de Párk
+ inson y Trastornos del Movimiento
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mds@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20271001
+SUMMARY:Congreso Internacional de Párkinson y Trastornos del Movimiento
+DESCRIPTION:Congreso Internacional de Párkinson y Trastornos del Movimient
+ o\nConfirma siempre en la web oficial: https://www.mdscongress.org/
+URL:https://www.mdscongress.org/
+TRANSP:TRANSPARENT
+LOCATION:Ámsterdam
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congreso Internacional de Párkinson y Trastornos del Movimient
+ o
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcn-resumen-20270406@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Cierra el envío de resúmenes: 28.º Congreso Mundial de Neurolog
+ ía
+DESCRIPTION:28.º Congreso Mundial de Neurología\nEmpieza al día siguient
+ e de acabar el de Málaga.\nConfirma siempre en la web oficial: https://wc
+ n-neurology.com/
+URL:https://wcn-neurology.com/
+TRANSP:TRANSPARENT
+LOCATION:Ciudad del Cabo\, Sudáfrica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 28.º Congreso Mundial de Neuro
+ logía
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: 28.º Congreso Mundial de Neuro
+ logía
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcn@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271026
+SUMMARY:28.º Congreso Mundial de Neurología
+DESCRIPTION:28.º Congreso Mundial de Neurología\nEmpieza al día siguient
+ e de acabar el de Málaga.\nConfirma siempre en la web oficial: https://wc
+ n-neurology.com/
+URL:https://wcn-neurology.com/
+TRANSP:TRANSPARENT
+LOCATION:Ciudad del Cabo\, Sudáfrica
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:28.º Congreso Mundial de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aes@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271208
+SUMMARY:AES\, Sociedad Estadounidense de Epilepsia
+DESCRIPTION:AES\, Sociedad Estadounidense de Epilepsia\nPlazos aún sin pub
+ licar.\nConfirma siempre en la web oficial: https://www.aesnet.org/
+URL:https://www.aesnet.org/
+TRANSP:TRANSPARENT
+LOCATION:Baltimore\, Estados Unidos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AES\, Sociedad Estadounidense de Epilepsia
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:appc27@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270701
+SUMMARY:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SENFC
+DESCRIPTION:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SE
+ NFC\nUn caso clínico nuevo cada semana\, con debate. Para residentes y es
+ pecialistas. Pregunta en la SENFC si aún admiten inscripciones y la tarif
+ a: en la edición 24-25 eran 50 € para residentes socios.\nConfirma siem
+ pre en la web oficial: https://neurofisiologia.com.es/aula-virtual-model/
+URL:https://neurofisiologia.com.es/aula-virtual-model/
+TRANSP:TRANSPARENT
+LOCATION:En línea\, aula virtual de la SENFC
+END:VEVENT
+BEGIN:VEVENT
+UID:b-ifcn-beca-20270301@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Se abre la solicitud: Becas de formación e investigación de la IF
+ CN
+DESCRIPTION:Becas de formación e investigación de la IFCN\nInvestigación
+ : hasta 25.000 dólares al año\; la de formación no indica importe\nExig
+ e un año como miembro de una sociedad de la IFCN y la carta de aceptació
+ n del centro antes de solicitarla.\nConfirma siempre en la web oficial: ht
+ tps://www.ifcn.info/education/education-and-research-fellowship-program
+URL:https://www.ifcn.info/education/education-and-research-fellowship-progr
+ am
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la solicitud: Becas de formación e investigación de l
+ a IFCN
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la solicitud: Becas de formación e investigación de l
+ a IFCN
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-ifcn-beca-20270430@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Cierra la solicitud: Becas de formación e investigación de la IFC
+ N
+DESCRIPTION:Becas de formación e investigación de la IFCN\nInvestigación
+ : hasta 25.000 dólares al año\; la de formación no indica importe\nExig
+ e un año como miembro de una sociedad de la IFCN y la carta de aceptació
+ n del centro antes de solicitarla.\nConfirma siempre en la web oficial: ht
+ tps://www.ifcn.info/education/education-and-research-fellowship-program
+URL:https://www.ifcn.info/education/education-and-research-fellowship-progr
+ am
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas de formación e investigación de la
+  IFCN
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas de formación e investigación de la
+  IFCN
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-sesint-beca-20270125@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Cierra la solicitud: Ayuda de la SES para investigación e intercam
+ bio
+DESCRIPTION:Ayuda de la SES para investigación e intercambio\n1.500 €\nP
+ ara socios de la SES.\nConfirma siempre en la web oficial: https://ses.org
+ .es/blog-post/becas-2022-2-3-2-2-2/
+URL:https://ses.org.es/blog-post/becas-2022-2-3-2-2-2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Ayuda de la SES para investigación e inte
+ rcambio
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Ayuda de la SES para investigación e inte
+ rcambio
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-sesinv-beca-20270125@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Cierra la solicitud: Becas de investigación de la SES
+DESCRIPTION:Becas de investigación de la SES\nDos becas de hasta 10.000 
+ €\, una para investigadores jóvenes\nDeben liderarlas socios de la SES\
+ , y al menos el 70 % de los participantes han de serlo.\nConfirma siempre 
+ en la web oficial: https://ses.org.es/blog-post/becas-2022-2-5-3-2-2/
+URL:https://ses.org.es/blog-post/becas-2022-2-5-3-2-2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas de investigación de la SES
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas de investigación de la SES
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-iec-beca-20270129@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cierra la solicitud: Becas para el Congreso Internacional de Epilep
+ sia
+DESCRIPTION:Becas para el Congreso Internacional de Epilepsia\nNo cubre tod
+ os los gastos\nSe pide al enviar el resumen\, con una carta de apoyo. Cons
+ ulta los requisitos.\nConfirma siempre en la web oficial: https://www.ilae
+ .org/congresses/37th-international-epilepsy-congress/section/sectionid/2
+URL:https://www.ilae.org/congresses/37th-international-epilepsy-congress/se
+ ction/sectionid/2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas para el Congreso Internacional de Ep
+ ilepsia
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas para el Congreso Internacional de Ep
+ ilepsia
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-ean-beca-20270114@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cierra la solicitud: Becas para el congreso de la EAN
+DESCRIPTION:Becas para el congreso de la EAN\nInscripción y alojamiento\nS
+ e marca al enviar el resumen. Para estudiantes y miembros de la sección d
+ e residentes de la EAN.\nConfirma siempre en la web oficial: https://www.e
+ an.org/congress2027/abstracts/public-submission-instructions
+URL:https://www.ean.org/congress2027/abstracts/public-submission-instructio
+ ns
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas para el congreso de la EAN
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas para el congreso de la EAN
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-sb-beca-20270111@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Cierra la solicitud: Becas para Sleep and Breathing
+DESCRIPTION:Becas para Sleep and Breathing\nInscripción en línea gratuita
+ \nPara socios de la ERS o la ESRS. Consulta los requisitos.\nConfirma siem
+ pre en la web oficial: https://channel.ersnet.org/hp-536-1-registration
+URL:https://channel.ersnet.org/hp-536-1-registration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas para Sleep and Breathing
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas para Sleep and Breathing
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-ws-beca-20270715@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Cierra la solicitud: Premio New Investigator de World Sleep
+DESCRIPTION:Premio New Investigator de World Sleep\nOral: inscripción y 1.
+ 000 dólares\; póster: 500 dólares\nPara estudiantes o personas con un t
+ ítulo universitario reciente. Se solicita aparte del resumen\, y para la 
+ comunicación oral el resumen cierra el 15 de mayo.\nConfirma siempre en l
+ a web oficial: https://worldsleepcongress.com/submit-abstracts-to-world-sl
+ eep-2027
+URL:https://worldsleepcongress.com/submit-abstracts-to-world-sleep-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Premio New Investigator de World Sleep
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Premio New Investigator de World Sleep
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-san-beca-20270501@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad Anda
+ luza de Neurología
+DESCRIPTION:Beca Teresa García Gómez de la Sociedad Andaluza de Neurolog
+ ía\n1.000 €\nSolo para residentes de Neurología de cuarto año que se 
+ forman en Andalucía.\nConfirma siempre en la web oficial: https://www.san
+ eurologia.org/2026/08/beca-de-rotacion-externa-2026-2027/
+URL:https://www.saneurologia.org/2026/08/beca-de-rotacion-externa-2026-2027
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad 
+ Andaluza de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad 
+ Andaluza de Neurología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

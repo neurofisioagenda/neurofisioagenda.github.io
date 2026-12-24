@@ -1,0 +1,539 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Neurofisio Agenda//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neurofisio Agenda 2027 (España)
+NAME:Neurofisio Agenda 2027 (España)
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:candanchu-inscripcion-20261230@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Cierra la inscripción: VIII Curso de Fisiopatología del Sueño
+DESCRIPTION:VIII Curso de Fisiopatología del Sueño\nGratis para socios de
+  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Dentro
+  de la XLII Reunión Neurofisiológica de Invierno.\nConfirma siempre en l
+ a web oficial: https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-s
+ ueno-edicion-2027.html
+URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
+ -2027.html
+TRANSP:TRANSPARENT
+LOCATION:Candanchú (Huesca)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la inscripción: VIII Curso de Fisiopatología del Sueñ
+ o
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la inscripción: VIII Curso de Fisiopatología del Sueñ
+ o
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:candanchu@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:VIII Curso de Fisiopatología del Sueño
+DESCRIPTION:VIII Curso de Fisiopatología del Sueño\nGratis para socios de
+  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Dentro
+  de la XLII Reunión Neurofisiológica de Invierno.\nConfirma siempre en l
+ a web oficial: https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-s
+ ueno-edicion-2027.html
+URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
+ -2027.html
+TRANSP:TRANSPARENT
+LOCATION:Candanchú (Huesca)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VIII Curso de Fisiopatología del Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ses-inscripcion-20270115@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Termina la inscripción anticipada: XXXV Reunión Anual de la Socie
+ dad Española de Sueño
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
+ o de comunicaciones cerró el 10 de noviembre.\nConfirma siempre en la web
+  oficial: https://congreso-ses.com/SES2027
+URL:https://congreso-ses.com/SES2027
+TRANSP:TRANSPARENT
+LOCATION:Logroño
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: XXXV Reunión Anual de la S
+ ociedad Española de Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: XXXV Reunión Anual de la S
+ ociedad Española de Sueño
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ses-inscripcion-20270217@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Inscripción obligatoria si presentas trabajo: XXXV Reunión Anual 
+ de la Sociedad Española de Sueño
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
+ o de comunicaciones cerró el 10 de noviembre.\nConfirma siempre en la web
+  oficial: https://congreso-ses.com/SES2027
+URL:https://congreso-ses.com/SES2027
+TRANSP:TRANSPARENT
+LOCATION:Logroño
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inscripción obligatoria si presentas trabajo: XXXV Reunión An
+ ual de la Sociedad Española de Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inscripción obligatoria si presentas trabajo: XXXV Reunión An
+ ual de la Sociedad Española de Sueño
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ses@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:XXXV Reunión Anual de la Sociedad Española de Sueño
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
+ o de comunicaciones cerró el 10 de noviembre.\nConfirma siempre en la web
+  oficial: https://congreso-ses.com/SES2027
+URL:https://congreso-ses.com/SES2027
+TRANSP:TRANSPARENT
+LOCATION:Logroño
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-abre-20270131@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurofisio
+ logía Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurof
+ isiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurof
+ isiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-abre-20270201@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo de Ne
+ urofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo d
+ e Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo d
+ e Neurofisiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-resumen-20270401@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de Neu
+ rofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de
+  Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de
+  Neurofisiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn-inscripcion-20270719@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Termina la inscripción anticipada: ECCN 2027\, Congreso Europeo de
+  Neurofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: ECCN 2027\, Congreso Europe
+ o de Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: ECCN 2027\, Congreso Europe
+ o de Neurofisiología Clínica
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eccn@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271023
+SUMMARY:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
+ dentes: 320 € hasta el 19 de julio\, 400 € después\, 500 € en sede\
+ nOrganizado con la SENFC. Hay hasta 100 becas de inscripción ligadas a te
+ ner un resumen aceptado\; consulta los requisitos.\nConfirma siempre en la
+  web oficial: https://eccn.ifcn.info/
+URL:https://eccn.ifcn.info/
+TRANSP:TRANSPARENT
+LOCATION:Málaga\, Palacio de Ferias y Congresos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vision@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:XV Curso de Electrofisiología de la Visión
+DESCRIPTION:XV Curso de Electrofisiología de la Visión\nGratis\n50 plazas
+ . No indica fecha límite: conviene pedirla pronto.\nConfirma siempre en l
+ a web oficial: https://www.neurofisiologiaclinicavm.org/
+URL:https://www.neurofisiologiaclinicavm.org/
+TRANSP:TRANSPARENT
+LOCATION:Hospital de Manises (Valencia)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XV Curso de Electrofisiología de la Visión
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epiped@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270228
+SUMMARY:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENEP)
+DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
+ P)\nComprueba en su web el plazo de inscripción: las fechas que muestra n
+ o son claras.\nConfirma siempre en la web oficial: https://grupoepilepsias
+ enep.com/
+URL:https://grupoepilepsiasenep.com/
+TRANSP:TRANSPARENT
+LOCATION:Barcelona y en línea
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
+ P)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ninojesus@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Jornada Sueño y Epilepsia en Población Infantil
+DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil\nResidentes 1
+ 15 €\; general 165 €\nPlazas limitadas\, sin fecha límite publicada. 
+ Se tramita en Formación Sanidad Madrid.\nConfirma siempre en la web ofici
+ al: https://www.neurofisiologiaclinicavm.org/
+URL:https://www.neurofisiologiaclinicavm.org/
+TRANSP:TRANSPARENT
+LOCATION:Hospital Niño Jesús\, Madrid
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:criticos@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:2.º Curso de EEG en Pacientes Críticos
+DESCRIPTION:2.º Curso de EEG en Pacientes Críticos\n70 € socios de la S
+ ENFC\; 150 € no socios\nLa SENFC lo marca como «actividad completa»: p
+ arece lleno. Pregunta por lista de espera en cursoeegryc@gmail.com.\nConfi
+ rma siempre en la web oficial: https://neurofisiologia.com.es/cursos/
+URL:https://neurofisiologia.com.es/cursos/
+TRANSP:TRANSPARENT
+LOCATION:Hospital Ramón y Cajal\, Madrid
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2.º Curso de EEG en Pacientes Críticos
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:senep-resumen-20270210@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Cierra el envío de comunicaciones: XLIX Reunión Anual de la SENEP
+  (neurología pediátrica)
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
+ irma siempre en la web oficial: https://congresosenep.es/
+URL:https://congresosenep.es/
+TRANSP:TRANSPARENT
+LOCATION:Valencia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de comunicaciones: XLIX Reunión Anual de la S
+ ENEP (neurología pediátrica)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra el envío de comunicaciones: XLIX Reunión Anual de la S
+ ENEP (neurología pediátrica)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:senep-inscripcion-20270228@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Termina la inscripción reducida: XLIX Reunión Anual de la SENEP (
+ neurología pediátrica)
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
+ irma siempre en la web oficial: https://congresosenep.es/
+URL:https://congresosenep.es/
+TRANSP:TRANSPARENT
+LOCATION:Valencia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción reducida: XLIX Reunión Anual de la SEN
+ EP (neurología pediátrica)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción reducida: XLIX Reunión Anual de la SEN
+ EP (neurología pediátrica)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:senep@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270606
+SUMMARY:XLIX Reunión Anual de la SENEP (neurología pediátrica)
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
+ irma siempre en la web oficial: https://congresosenep.es/
+URL:https://congresosenep.es/
+TRANSP:TRANSPARENT
+LOCATION:Valencia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epns-inscripcion-20270223@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Termina la inscripción anticipada: 17.º Congreso Europeo de Neuro
+ logía Pediátrica (EPNS)
+DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)\nEl pl
+ azo de resúmenes ya cerró.\nConfirma siempre en la web oficial: https://
+ www.epns.info/
+URL:https://www.epns.info/
+TRANSP:TRANSPARENT
+LOCATION:Barcelona\, CCIB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 17.º Congreso Europeo de N
+ eurología Pediátrica (EPNS)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Termina la inscripción anticipada: 17.º Congreso Europeo de N
+ eurología Pediátrica (EPNS)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epns@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270411
+SUMMARY:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
+DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)\nEl pl
+ azo de resúmenes ya cerró.\nConfirma siempre en la web oficial: https://
+ www.epns.info/
+URL:https://www.epns.info/
+TRANSP:TRANSPARENT
+LOCATION:Barcelona\, CCIB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:appc27@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270701
+SUMMARY:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SENFC
+DESCRIPTION:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SE
+ NFC\nUn caso clínico nuevo cada semana\, con debate. Para residentes y es
+ pecialistas. Pregunta en la SENFC si aún admiten inscripciones y la tarif
+ a: en la edición 24-25 eran 50 € para residentes socios.\nConfirma siem
+ pre en la web oficial: https://neurofisiologia.com.es/aula-virtual-model/
+URL:https://neurofisiologia.com.es/aula-virtual-model/
+TRANSP:TRANSPARENT
+LOCATION:En línea\, aula virtual de la SENFC
+END:VEVENT
+BEGIN:VEVENT
+UID:b-sesint-beca-20270125@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Cierra la solicitud: Ayuda de la SES para investigación e intercam
+ bio
+DESCRIPTION:Ayuda de la SES para investigación e intercambio\n1.500 €\nP
+ ara socios de la SES.\nConfirma siempre en la web oficial: https://ses.org
+ .es/blog-post/becas-2022-2-3-2-2-2/
+URL:https://ses.org.es/blog-post/becas-2022-2-3-2-2-2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Ayuda de la SES para investigación e inte
+ rcambio
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Ayuda de la SES para investigación e inte
+ rcambio
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-sesinv-beca-20270125@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Cierra la solicitud: Becas de investigación de la SES
+DESCRIPTION:Becas de investigación de la SES\nDos becas de hasta 10.000 
+ €\, una para investigadores jóvenes\nDeben liderarlas socios de la SES\
+ , y al menos el 70 % de los participantes han de serlo.\nConfirma siempre 
+ en la web oficial: https://ses.org.es/blog-post/becas-2022-2-5-3-2-2/
+URL:https://ses.org.es/blog-post/becas-2022-2-5-3-2-2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas de investigación de la SES
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Becas de investigación de la SES
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-san-beca-20270501@neurofisioagenda.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad Anda
+ luza de Neurología
+DESCRIPTION:Beca Teresa García Gómez de la Sociedad Andaluza de Neurolog
+ ía\n1.000 €\nSolo para residentes de Neurología de cuarto año que se 
+ forman en Andalucía.\nConfirma siempre en la web oficial: https://www.san
+ eurologia.org/2026/08/beca-de-rotacion-externa-2026-2027/
+URL:https://www.saneurologia.org/2026/08/beca-de-rotacion-externa-2026-2027
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad 
+ Andaluza de Neurología
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad 
+ Andaluza de Neurología
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
