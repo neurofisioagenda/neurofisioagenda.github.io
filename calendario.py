@@ -19,15 +19,16 @@ def vev(uid,ini,fin,tit,e,alarmas):
     for t,m in alarmas:L+=['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(tit),'TRIGGER:'+t,'END:VALARM']
     return L+['END:VEVENT']
 P=[('-P6DT15H',7),('-PT15H',1)]
-def cal(fich,nombre,evs):
+# Pocos avisos: una semana antes de cada plazo; el de España, también el día antes. Los congresos en sí no avisan
+def cal(fich,nombre,evs,avisos):
     L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Neurofisio Agenda//ES','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:'+nombre,'NAME:'+nombre,'X-WR-TIMEZONE:Europe/Madrid','REFRESH-INTERVAL;VALUE=DURATION:P1D','X-PUBLISHED-TTL:P1D']
     n=0
     for e in evs:
         for p in e['plazos']:
             if p['fecha']<J['revisado'] :continue
-            L+=vev(f"{e['id']}-{p['tipo']}-{f(p['fecha'])}",p['fecha'],p['fecha'],f"{p['texto']}: {e['nombre']}",e,P);n+=1
+            L+=vev(f"{e['id']}-{p['tipo']}-{f(p['fecha'])}",p['fecha'],p['fecha'],f"{p['texto']}: {e['nombre']}",e,avisos);n+=1
         if e['ini'] and (e['fin'] or e['ini'])>=J['revisado']:
-            L+=vev(e['id'],e['ini'],e['fin'] or e['ini'],e['nombre'],e,[] if e.get('cuando') else P[:1]);n+=1
+            L+=vev(e['id'],e['ini'],e['fin'] or e['ini'],e['nombre'],e,[]);n+=1
     open(fich,'w',encoding='utf-8',newline='').write('\r\n'.join(map(corta,L+['END:VCALENDAR']))+'\r\n');print(fich,n)
-cal('agenda.ics','Neurofisio Agenda 2027',J['eventos'])
-cal('espana.ics','Neurofisio Agenda 2027 (España)',[e for e in J['eventos'] if e['zona']=='España'])
+cal('agenda.ics','Neurofisio Agenda 2027',J['eventos'],P[:1])
+cal('espana.ics','Neurofisio Agenda 2027 (España)',[e for e in J['eventos'] if e['zona']=='España'],P)

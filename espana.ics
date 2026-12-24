@@ -51,11 +51,6 @@ URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
  -2027.html
 TRANSP:TRANSPARENT
 LOCATION:Candanchú (Huesca)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:VIII Curso de Fisiopatología del Sueño
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ses-inscripcion-20270115@neurofisioagenda.github.io
@@ -121,11 +116,6 @@ DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
 URL:https://congreso-ses.com/SES2027
 TRANSP:TRANSPARENT
 LOCATION:Logroño
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-abre-20270131@neurofisioagenda.github.io
@@ -253,11 +243,6 @@ DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
 URL:https://eccn.ifcn.info/
 TRANSP:TRANSPARENT
 LOCATION:Málaga\, Palacio de Ferias y Congresos
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vision@neurofisioagenda.github.io
@@ -271,11 +256,6 @@ DESCRIPTION:XV Curso de Electrofisiología de la Visión\nGratis\n50 plazas
 URL:https://www.neurofisiologiaclinicavm.org/
 TRANSP:TRANSPARENT
 LOCATION:Hospital de Manises (Valencia)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:XV Curso de Electrofisiología de la Visión
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epiped@neurofisioagenda.github.io
@@ -290,12 +270,6 @@ DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
 URL:https://grupoepilepsiasenep.com/
 TRANSP:TRANSPARENT
 LOCATION:Barcelona y en línea
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
- P)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ninojesus@neurofisioagenda.github.io
@@ -310,11 +284,6 @@ DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil\nResidentes 1
 URL:https://www.neurofisiologiaclinicavm.org/
 TRANSP:TRANSPARENT
 LOCATION:Hospital Niño Jesús\, Madrid
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:criticos@neurofisioagenda.github.io
@@ -329,11 +298,6 @@ DESCRIPTION:2.º Curso de EEG en Pacientes Críticos\n70 € socios de la S
 URL:https://neurofisiologia.com.es/cursos/
 TRANSP:TRANSPARENT
 LOCATION:Hospital Ramón y Cajal\, Madrid
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:2.º Curso de EEG en Pacientes Críticos
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:senep-resumen-20270210@neurofisioagenda.github.io
@@ -396,11 +360,6 @@ DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
 URL:https://congresosenep.es/
 TRANSP:TRANSPARENT
 LOCATION:Valencia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epns-inscripcion-20270223@neurofisioagenda.github.io
@@ -440,11 +399,6 @@ DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)\nEl pl
 URL:https://www.epns.info/
 TRANSP:TRANSPARENT
 LOCATION:Barcelona\, CCIB
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:appc27@neurofisioagenda.github.io

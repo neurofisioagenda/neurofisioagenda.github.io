@@ -29,12 +29,6 @@ DESCRIPTION:Cierra la inscripción: VIII Curso de Fisiopatología del Sueñ
  o
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la inscripción: VIII Curso de Fisiopatología del Sueñ
- o
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:candanchu@neurofisioagenda.github.io
@@ -51,11 +45,6 @@ URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
  -2027.html
 TRANSP:TRANSPARENT
 LOCATION:Candanchú (Huesca)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:VIII Curso de Fisiopatología del Sueño
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ses-inscripcion-20270115@neurofisioagenda.github.io
@@ -75,12 +64,6 @@ ACTION:DISPLAY
 DESCRIPTION:Termina la inscripción anticipada: XXXV Reunión Anual de la S
  ociedad Española de Sueño
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: XXXV Reunión Anual de la S
- ociedad Española de Sueño
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -102,12 +85,6 @@ DESCRIPTION:Inscripción obligatoria si presentas trabajo: XXXV Reunión An
  ual de la Sociedad Española de Sueño
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Inscripción obligatoria si presentas trabajo: XXXV Reunión An
- ual de la Sociedad Española de Sueño
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ses@neurofisioagenda.github.io
@@ -121,11 +98,6 @@ DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño\nEl plaz
 URL:https://congreso-ses.com/SES2027
 TRANSP:TRANSPARENT
 LOCATION:Logroño
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:XXXV Reunión Anual de la Sociedad Española de Sueño
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-abre-20270131@neurofisioagenda.github.io
@@ -147,12 +119,6 @@ ACTION:DISPLAY
 DESCRIPTION:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurof
  isiología Clínica
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurof
- isiología Clínica
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -176,12 +142,6 @@ DESCRIPTION:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo d
  e Neurofisiología Clínica
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo d
- e Neurofisiología Clínica
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-resumen-20270401@neurofisioagenda.github.io
@@ -203,12 +163,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de
   Neurofisiología Clínica
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de
-  Neurofisiología Clínica
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -232,12 +186,6 @@ DESCRIPTION:Termina la inscripción anticipada: ECCN 2027\, Congreso Europe
  o de Neurofisiología Clínica
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: ECCN 2027\, Congreso Europe
- o de Neurofisiología Clínica
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn@neurofisioagenda.github.io
@@ -253,11 +201,6 @@ DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica\nResi
 URL:https://eccn.ifcn.info/
 TRANSP:TRANSPARENT
 LOCATION:Málaga\, Palacio de Ferias y Congresos
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vision@neurofisioagenda.github.io
@@ -271,11 +214,6 @@ DESCRIPTION:XV Curso de Electrofisiología de la Visión\nGratis\n50 plazas
 URL:https://www.neurofisiologiaclinicavm.org/
 TRANSP:TRANSPARENT
 LOCATION:Hospital de Manises (Valencia)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:XV Curso de Electrofisiología de la Visión
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epiped@neurofisioagenda.github.io
@@ -290,12 +228,6 @@ DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
 URL:https://grupoepilepsiasenep.com/
 TRANSP:TRANSPARENT
 LOCATION:Barcelona y en línea
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENE
- P)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ninojesus@neurofisioagenda.github.io
@@ -310,11 +242,6 @@ DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil\nResidentes 1
 URL:https://www.neurofisiologiaclinicavm.org/
 TRANSP:TRANSPARENT
 LOCATION:Hospital Niño Jesús\, Madrid
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jornada Sueño y Epilepsia en Población Infantil
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:criticos@neurofisioagenda.github.io
@@ -329,11 +256,6 @@ DESCRIPTION:2.º Curso de EEG en Pacientes Críticos\n70 € socios de la S
 URL:https://neurofisiologia.com.es/cursos/
 TRANSP:TRANSPARENT
 LOCATION:Hospital Ramón y Cajal\, Madrid
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:2.º Curso de EEG en Pacientes Críticos
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:senep-resumen-20270210@neurofisioagenda.github.io
@@ -352,12 +274,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra el envío de comunicaciones: XLIX Reunión Anual de la S
  ENEP (neurología pediátrica)
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de comunicaciones: XLIX Reunión Anual de la S
- ENEP (neurología pediátrica)
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -378,12 +294,6 @@ DESCRIPTION:Termina la inscripción reducida: XLIX Reunión Anual de la SEN
  EP (neurología pediátrica)
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción reducida: XLIX Reunión Anual de la SEN
- EP (neurología pediátrica)
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:senep@neurofisioagenda.github.io
@@ -396,11 +306,6 @@ DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)\nConf
 URL:https://congresosenep.es/
 TRANSP:TRANSPARENT
 LOCATION:Valencia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:XLIX Reunión Anual de la SENEP (neurología pediátrica)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:brno@neurofisioagenda.github.io
@@ -413,12 +318,6 @@ DESCRIPTION:16.ª Escuela ILAE de evaluación prequirúrgica de la epilepsi
 URL:https://www.ilae.org/congresses
 TRANSP:TRANSPARENT
 LOCATION:Brno\, Chequia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:16.ª Escuela ILAE de evaluación prequirúrgica de la epilepsi
- a
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mayo@neurofisioagenda.github.io
@@ -431,11 +330,6 @@ DESCRIPTION:Mayo Clinic: EMG\, ecografía neuromuscular y EEG\nConfirma sie
 URL:https://ce.mayo.edu/emgeeg2027
 TRANSP:TRANSPARENT
 LOCATION:Amelia Island\, Florida
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mayo Clinic: EMG\, ecografía neuromuscular y EEG
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:acns-inscripcion-20270225@neurofisioagenda.github.io
@@ -457,12 +351,6 @@ DESCRIPTION:Termina la inscripción anticipada: ACNS\, reunión anual y cur
  sos
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: ACNS\, reunión anual y cur
- sos
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:acns@neurofisioagenda.github.io
@@ -478,11 +366,6 @@ URL:https://www.acns.org/meetings/annual-meeting-and-courses/2027-annual-me
  eting--courses/registration
 TRANSP:TRANSPARENT
 LOCATION:Seattle\, Estados Unidos
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ACNS\, reunión anual y cursos
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultraemg@neurofisioagenda.github.io
@@ -495,11 +378,6 @@ DESCRIPTION:AANEM UltraEMG\nConfirma siempre en la web oficial: https://www
 URL:https://www.aanem.org/meetings/future-annual-meetings
 TRANSP:TRANSPARENT
 LOCATION:Fort Lauderdale\, Florida
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AANEM UltraEMG
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:basel@neurofisioagenda.github.io
@@ -512,12 +390,6 @@ DESCRIPTION:Reunión trinacional de epileptología (Alemania\, Austria y Su
 URL:https://www.ilae.org/congresses
 TRANSP:TRANSPARENT
 LOCATION:Basilea\, Suiza
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reunión trinacional de epileptología (Alemania\, Austria y Su
- iza)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dgkn@neurofisioagenda.github.io
@@ -531,11 +403,6 @@ DESCRIPTION:DGKN 2027\, congreso alemán de neurofisiología clínica\nConf
 URL:https://dgn.m-anage.com/Home/Index/Event/dgkn27/de-DE
 TRANSP:TRANSPARENT
 LOCATION:Augsburgo\, Alemania
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:DGKN 2027\, congreso alemán de neurofisiología clínica
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eeg1@neurofisioagenda.github.io
@@ -548,11 +415,6 @@ DESCRIPTION:9.ª Escuela ILAE: EEG en el primer año de vida\nConfirma siem
 URL:https://www.ilae.org/congresses
 TRANSP:TRANSPARENT
 LOCATION:Santiago de Chile
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:9.ª Escuela ILAE: EEG en el primer año de vida
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:struct@neurofisioagenda.github.io
@@ -565,11 +427,6 @@ DESCRIPTION:4.º Congreso de Epilepsia Estructural y Crisis Sintomáticas\n
 URL:https://www.ilae.org/congresses
 TRANSP:TRANSPARENT
 LOCATION:Gotemburgo\, Suecia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:4.º Congreso de Epilepsia Estructural y Crisis Sintomáticas
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bscn-inscripcion-20270115@neurofisioagenda.github.io
@@ -587,11 +444,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deja de ser reembolsable: 12.º Curso trienal de la BSCN
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deja de ser reembolsable: 12.º Curso trienal de la BSCN
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -611,11 +463,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra la inscripción: 12.º Curso trienal de la BSCN
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la inscripción: 12.º Curso trienal de la BSCN
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bscn@neurofisioagenda.github.io
@@ -629,11 +476,6 @@ DESCRIPTION:12.º Curso trienal de la BSCN\n850 £ residentes socios de la
 URL:https://www.bscn.org.uk/event-details.aspx?Group=events&id=103
 TRANSP:TRANSPARENT
 LOCATION:Clare College\, Cambridge
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:12.º Curso trienal de la BSCN
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sinc@neurofisioagenda.github.io
@@ -646,11 +488,6 @@ DESCRIPTION:71.º Congreso de la sociedad italiana (SINC)\nConfirma siempre
 URL:https://sinc-italia.it
 TRANSP:TRANSPARENT
 LOCATION:Catania\, Italia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:71.º Congreso de la sociedad italiana (SINC)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sleep-resumen-20270315@neurofisioagenda.github.io
@@ -668,11 +505,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierran los resúmenes de última hora: SLEEP 2027
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierran los resúmenes de última hora: SLEEP 2027
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sleep@neurofisioagenda.github.io
@@ -685,11 +517,6 @@ DESCRIPTION:SLEEP 2027\nLa inscripción se abre en enero.\nConfirma siempre
 URL:https://www.sleepmeeting.org/
 TRANSP:TRANSPARENT
 LOCATION:Denver\, Estados Unidos
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SLEEP 2027
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ean-resumen-20270114@neurofisioagenda.github.io
@@ -708,12 +535,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra el envío de resúmenes: EAN 2027\, Academia Europea de 
  Neurología
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: EAN 2027\, Academia Europea de 
- Neurología
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -734,12 +555,6 @@ DESCRIPTION:Termina la inscripción anticipada: EAN 2027\, Academia Europea
   de Neurología
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: EAN 2027\, Academia Europea
-  de Neurología
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ean-resumen-20270505@neurofisioagenda.github.io
@@ -759,12 +574,6 @@ DESCRIPTION:Cierran los resúmenes de última hora: EAN 2027\, Academia Eur
  opea de Neurología
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierran los resúmenes de última hora: EAN 2027\, Academia Eur
- opea de Neurología
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ean@neurofisioagenda.github.io
@@ -777,11 +586,6 @@ DESCRIPTION:EAN 2027\, Academia Europea de Neurología\nConfirma siempre en
 URL:https://www.ean.org/congress2027/
 TRANSP:TRANSPARENT
 LOCATION:Gotemburgo\, Suecia\, y en línea
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EAN 2027\, Academia Europea de Neurología
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:servolo@neurofisioagenda.github.io
@@ -794,11 +598,6 @@ DESCRIPTION:23.º Curso avanzado de epilepsia de San Servolo\nConfirma siem
 URL:https://www.ilae.org/congresses
 TRANSP:TRANSPARENT
 LOCATION:Venecia\, Italia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:23.º Curso avanzado de epilepsia de San Servolo
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ictals@neurofisioagenda.github.io
@@ -812,11 +611,6 @@ DESCRIPTION:ICTALS\, tecnología y análisis de crisis\nDías exactos por c
 URL:https://www.ilae.org/congresses
 TRANSP:TRANSPARENT
 LOCATION:Newcastle\, Reino Unido
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ICTALS\, tecnología y análisis de crisis
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iec-resumen-20270129@neurofisioagenda.github.io
@@ -836,12 +630,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra el envío de resúmenes: 37.º Congreso Internacional de
   Epilepsia (ILAE)
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: 37.º Congreso Internacional de
-  Epilepsia (ILAE)
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -863,12 +651,6 @@ DESCRIPTION:Termina la inscripción anticipada: 37.º Congreso Internaciona
  l de Epilepsia (ILAE)
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: 37.º Congreso Internaciona
- l de Epilepsia (ILAE)
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iec@neurofisioagenda.github.io
@@ -882,11 +664,6 @@ DESCRIPTION:37.º Congreso Internacional de Epilepsia (ILAE)\nHay bolsas de
 URL:https://www.ilae.org/congresses/37th-international-epilepsy-congress
 TRANSP:TRANSPARENT
 LOCATION:Ámsterdam
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:37.º Congreso Internacional de Epilepsia (ILAE)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsleep-resumen-20270120@neurofisioagenda.github.io
@@ -903,11 +680,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Resúmenes con revisión rápida: World Sleep 2027
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Resúmenes con revisión rápida: World Sleep 2027
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -926,11 +698,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierran los resúmenes para oral: World Sleep 2027
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierran los resúmenes para oral: World Sleep 2027
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsleep-resumen-20270715@neurofisioagenda.github.io
@@ -948,11 +715,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierran los resúmenes para póster: World Sleep 2027
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierran los resúmenes para póster: World Sleep 2027
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsleep@neurofisioagenda.github.io
@@ -965,11 +727,6 @@ DESCRIPTION:World Sleep 2027\nConfirma siempre en la web oficial: https://w
 URL:https://worldsleepcongress.com/
 TRANSP:TRANSPARENT
 LOCATION:Montreal\, Canadá
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:World Sleep 2027
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:latam@neurofisioagenda.github.io
@@ -982,11 +739,6 @@ DESCRIPTION:Congreso del capítulo latinoamericano de la IFCN\nConfirma sie
 URL:https://www.ifcn.info/meetings-and-events/calendar
 TRANSP:TRANSPARENT
 LOCATION:Buenos Aires
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Congreso del capítulo latinoamericano de la IFCN
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pedemg@neurofisioagenda.github.io
@@ -1000,11 +752,6 @@ DESCRIPTION:15.º Congreso Internacional de EMG Pediátrica\nPlazos aún si
 URL:https://www.bscn.org.uk/event-details.aspx?Group=events&id=106
 TRANSP:TRANSPARENT
 LOCATION:Clare College\, Cambridge
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:15.º Congreso Internacional de EMG Pediátrica
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aanem-abre-20270101@neurofisioagenda.github.io
@@ -1021,11 +768,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Se abre el envío de resúmenes: AANEM\, reunión anual
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Se abre el envío de resúmenes: AANEM\, reunión anual
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1044,11 +786,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra el envío de resúmenes: AANEM\, reunión anual
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: AANEM\, reunión anual
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aanem@neurofisioagenda.github.io
@@ -1061,11 +798,6 @@ DESCRIPTION:AANEM\, reunión anual\nConfirma siempre en la web oficial: htt
 URL:https://www.aanem.org/meetings/annual-meeting
 TRANSP:TRANSPARENT
 LOCATION:San Antonio\, Texas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AANEM\, reunión anual
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:status-resumen-20270111@neurofisioagenda.github.io
@@ -1085,12 +817,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra el envío de resúmenes: 10.º Coloquio Londres-Innsbruc
  k sobre estado epiléptico
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: 10.º Coloquio Londres-Innsbruc
- k sobre estado epiléptico
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1112,12 +838,6 @@ DESCRIPTION:Termina la inscripción anticipada: 10.º Coloquio Londres-Inns
  bruck sobre estado epiléptico
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: 10.º Coloquio Londres-Inns
- bruck sobre estado epiléptico
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:status@neurofisioagenda.github.io
@@ -1131,11 +851,6 @@ DESCRIPTION:10.º Coloquio Londres-Innsbruck sobre estado epiléptico\nTamb
 URL:https://statusepilepticus.eu/
 TRANSP:TRANSPARENT
 LOCATION:Billrothhaus\, Viena
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:10.º Coloquio Londres-Innsbruck sobre estado epiléptico
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sbreath-inscripcion-20270127@neurofisioagenda.github.io
@@ -1158,12 +873,6 @@ DESCRIPTION:Termina la inscripción anticipada: Sleep and Breathing 2027 (E
  RS y ESRS)
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: Sleep and Breathing 2027 (E
- RS y ESRS)
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sbreath@neurofisioagenda.github.io
@@ -1179,11 +888,6 @@ DESCRIPTION:Sleep and Breathing 2027 (ERS y ESRS)\n495 € socios de ERS o
 URL:https://channel.ersnet.org/hp-536-1-registration
 TRANSP:TRANSPARENT
 LOCATION:Amberes\, Bélgica\, y en línea
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sleep and Breathing 2027 (ERS y ESRS)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epns-inscripcion-20270223@neurofisioagenda.github.io
@@ -1204,12 +908,6 @@ DESCRIPTION:Termina la inscripción anticipada: 17.º Congreso Europeo de N
  eurología Pediátrica (EPNS)
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la inscripción anticipada: 17.º Congreso Europeo de N
- eurología Pediátrica (EPNS)
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epns@neurofisioagenda.github.io
@@ -1223,11 +921,6 @@ DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)\nEl pl
 URL:https://www.epns.info/
 TRANSP:TRANSPARENT
 LOCATION:Barcelona\, CCIB
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bstim@neurofisioagenda.github.io
@@ -1243,11 +936,6 @@ URL:https://www.elsevier.com/events/conferences/all/international-brain-sti
  mulation-conference
 TRANSP:TRANSPARENT
 LOCATION:Lyon\, Francia
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:7.º Congreso Internacional de Estimulación Cerebral
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aan-inscripcion-20270204@neurofisioagenda.github.io
@@ -1268,12 +956,6 @@ ACTION:DISPLAY
 DESCRIPTION:Termina la tarifa más barata: AAN\, Academia Estadounidense de
   Neurología
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la tarifa más barata: AAN\, Academia Estadounidense de
-  Neurología
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1296,12 +978,6 @@ DESCRIPTION:Termina la segunda tarifa: AAN\, Academia Estadounidense de Neu
  rología
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Termina la segunda tarifa: AAN\, Academia Estadounidense de Neu
- rología
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aan@neurofisioagenda.github.io
@@ -1316,11 +992,6 @@ DESCRIPTION:AAN\, Academia Estadounidense de Neurología\nTiene sesiones pr
 URL:https://www.aan.com/events/annual-meeting/registration
 TRANSP:TRANSPARENT
 LOCATION:Washington y en línea
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AAN\, Academia Estadounidense de Neurología
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pns-abre-20270114@neurofisioagenda.github.io
@@ -1340,11 +1011,6 @@ ACTION:DISPLAY
 DESCRIPTION:Se abre la inscripción: PNS\, Sociedad del Nervio Periférico
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Se abre la inscripción: PNS\, Sociedad del Nervio Periférico
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pns@neurofisioagenda.github.io
@@ -1359,11 +1025,6 @@ DESCRIPTION:PNS\, Sociedad del Nervio Periférico\nLa fecha de la tarifa an
 URL:https://pnsociety.com/meetings/future-meetings/
 TRANSP:TRANSPARENT
 LOCATION:Chicago\, Estados Unidos
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:PNS\, Sociedad del Nervio Periférico
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asnm@neurofisioagenda.github.io
@@ -1376,11 +1037,6 @@ DESCRIPTION:ASNM\, monitorización neurofisiológica\nConfirma siempre en l
 URL:https://asnm.org/2027-annual-meeting/
 TRANSP:TRANSPARENT
 LOCATION:Austin\, Texas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ASNM\, monitorización neurofisiológica
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icnmd-resumen-20270122@neurofisioagenda.github.io
@@ -1400,12 +1056,6 @@ DESCRIPTION:Cierra el envío de resúmenes: 20.º Congreso Internacional de
   Enfermedades Neuromusculares
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: 20.º Congreso Internacional de
-  Enfermedades Neuromusculares
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icnmd@neurofisioagenda.github.io
@@ -1418,11 +1068,6 @@ DESCRIPTION:20.º Congreso Internacional de Enfermedades Neuromusculares\nC
 URL:https://icnmd.org/
 TRANSP:TRANSPARENT
 LOCATION:Chiba\, Japón
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:20.º Congreso Internacional de Enfermedades Neuromusculares
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mds-resumen-20270315@neurofisioagenda.github.io
@@ -1442,12 +1087,6 @@ DESCRIPTION:Cierra el envío de resúmenes: Congreso Internacional de Párk
  inson y Trastornos del Movimiento
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: Congreso Internacional de Párk
- inson y Trastornos del Movimiento
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mds@neurofisioagenda.github.io
@@ -1460,12 +1099,6 @@ DESCRIPTION:Congreso Internacional de Párkinson y Trastornos del Movimient
 URL:https://www.mdscongress.org/
 TRANSP:TRANSPARENT
 LOCATION:Ámsterdam
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Congreso Internacional de Párkinson y Trastornos del Movimient
- o
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wcn-resumen-20270406@neurofisioagenda.github.io
@@ -1486,12 +1119,6 @@ DESCRIPTION:Cierra el envío de resúmenes: 28.º Congreso Mundial de Neuro
  logía
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra el envío de resúmenes: 28.º Congreso Mundial de Neuro
- logía
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wcn@neurofisioagenda.github.io
@@ -1505,11 +1132,6 @@ DESCRIPTION:28.º Congreso Mundial de Neurología\nEmpieza al día siguient
 URL:https://wcn-neurology.com/
 TRANSP:TRANSPARENT
 LOCATION:Ciudad del Cabo\, Sudáfrica
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:28.º Congreso Mundial de Neurología
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aes@neurofisioagenda.github.io
@@ -1522,11 +1144,6 @@ DESCRIPTION:AES\, Sociedad Estadounidense de Epilepsia\nPlazos aún sin pub
 URL:https://www.aesnet.org/
 TRANSP:TRANSPARENT
 LOCATION:Baltimore\, Estados Unidos
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AES\, Sociedad Estadounidense de Epilepsia
-TRIGGER:-P6DT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:appc27@neurofisioagenda.github.io
@@ -1564,12 +1181,6 @@ DESCRIPTION:Se abre la solicitud: Becas de formación e investigación de l
  a IFCN
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Se abre la solicitud: Becas de formación e investigación de l
- a IFCN
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-ifcn-beca-20270430@neurofisioagenda.github.io
@@ -1592,12 +1203,6 @@ DESCRIPTION:Cierra la solicitud: Becas de formación e investigación de la
   IFCN
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Becas de formación e investigación de la
-  IFCN
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-sesint-beca-20270125@neurofisioagenda.github.io
@@ -1617,12 +1222,6 @@ DESCRIPTION:Cierra la solicitud: Ayuda de la SES para investigación e inte
  rcambio
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Ayuda de la SES para investigación e inte
- rcambio
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-sesinv-beca-20270125@neurofisioagenda.github.io
@@ -1640,11 +1239,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Cierra la solicitud: Becas de investigación de la SES
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Becas de investigación de la SES
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1667,12 +1261,6 @@ DESCRIPTION:Cierra la solicitud: Becas para el Congreso Internacional de Ep
  ilepsia
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Becas para el Congreso Internacional de Ep
- ilepsia
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-ean-beca-20270114@neurofisioagenda.github.io
@@ -1692,11 +1280,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra la solicitud: Becas para el congreso de la EAN
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Becas para el congreso de la EAN
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-sb-beca-20270111@neurofisioagenda.github.io
@@ -1713,11 +1296,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Cierra la solicitud: Becas para Sleep and Breathing
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Becas para Sleep and Breathing
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1739,11 +1317,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra la solicitud: Premio New Investigator de World Sleep
 TRIGGER:-P6DT15H
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Premio New Investigator de World Sleep
-TRIGGER:-PT15H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-san-beca-20270501@neurofisioagenda.github.io
@@ -1764,12 +1337,6 @@ ACTION:DISPLAY
 DESCRIPTION:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad 
  Andaluza de Neurología
 TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad 
- Andaluza de Neurología
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
