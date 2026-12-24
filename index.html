@@ -82,7 +82,7 @@ const pasado=e=>!!e.ini&&faltan(e.fin)<0,curso=e=>!!e.ini&&faltan(e.ini)<=0&&fal
 const rango=e=>{if(e.cuando)return esc(e.cuando);if(!e.ini)return'Fecha por anunciar';const a=D(e.ini),b=D(e.fin),m=x=>MES[x.getMonth()];return e.ini===e.fin?a.getDate()+' de '+m(a):a.getMonth()===b.getMonth()?`${a.getDate()}–${b.getDate()} de ${m(a)}`:`${a.getDate()} de ${m(a)} – ${b.getDate()} de ${m(b)}`};
 const url=u=>/^https:\/\//.test(u)?esc(u):'#';
 let ev=[],rev='',marcas={},db=null,base='',dl=null,vista='eventos',q='',llave='marcas',zona='';const abierto=new Set();
-try{marcas=JSON.parse(localStorage.getItem('marcas')||'{}');vista=localStorage.getItem('vista')||vista;zona=localStorage.getItem('zona')||'';$('tema').value=localStorage.getItem('tema')||''}catch(e){}
+try{marcas=JSON.parse(localStorage.getItem('marcas')||'{}');for(const k of ['vista','zona','tema'])localStorage.removeItem(k);const c=JSON.parse(sessionStorage.getItem('sigue')||'null');sessionStorage.removeItem('sigue');if(c){vista=c[0];zona=c[1];$('tema').value=c[2];$('q').value=q=c[3]}}catch(e){}
 const guarda=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const pasa=e=>{const t=$('tema').value;return(!zona||e.zona===zona)&&(!t||(t==='rec'?e.destacado:e.temas.includes(t)))&&(!q||norm(e.nombre+' '+e.lugar+' '+e.temas.join(' ')).includes(norm(q)))};
@@ -128,10 +128,10 @@ $('vista').addEventListener('click',async k=>{const b=k.target.closest('button[d
  const m={fav:false,ins:false,...marcas[i]};m[a]=!m[a];marcas={...marcas,[i]:m};guarda(llave,JSON.stringify(marcas));pinta();
  if(db&&base)try{await db.doc(base+'/'+i).set(m)}catch(_){}});
 $('vista').addEventListener('toggle',k=>{const d=k.target;if(d.dataset?.k)d.open?abierto.add(d.dataset.k):abierto.delete(d.dataset.k)},true);
-document.querySelector('nav').addEventListener('click',k=>{const b=k.target.closest('button');if(!b)return;vista=b.dataset.v;guarda('vista',vista);pinta();$('fil').scrollIntoView({block:'start'})});
-$('zona').addEventListener('click',k=>{const b=k.target.closest('button');if(!b)return;zona=b.dataset.z;guarda('zona',zona);pinta()});
+document.querySelector('nav').addEventListener('click',k=>{const b=k.target.closest('button');if(!b)return;vista=b.dataset.v;pinta();$('fil').scrollIntoView({block:'start'})});
+$('zona').addEventListener('click',k=>{const b=k.target.closest('button');if(!b)return;zona=b.dataset.z;pinta()});
 $('meses').addEventListener('change',()=>{const v=$('meses').value;if(v)$('m'+v)?.scrollIntoView({block:'start'});$('meses').value=''});
-$('tema').addEventListener('change',()=>{guarda('tema',$('tema').value);pinta()});
+$('tema').addEventListener('change',()=>{pinta()});
 const ua=navigator.userAgent,esAn=/Android/i.test(ua);const esIP=/iPhone|iPad|iPod/i.test(ua);$('avip').hidden=$('av3').hidden=$('av4').hidden=esAn;$('avan').hidden=esIP;$('av1').hidden=$('av2').hidden=!esAn;
 let pide=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();pide=e});
 const app=navigator.standalone||matchMedia('(display-mode: standalone)').matches;if(app)$('ver').hidden=true;
@@ -156,8 +156,11 @@ $('q').addEventListener('input',()=>{q=$('q').value.trim();pinta()});
 const carga=()=>fetch('eventos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{ev=j.eventos;rev=j.revisado;pinta()});
 carga().catch(()=>{$('vista').innerHTML='<p class="vac">No se ha podido cargar la agenda. Comprueba la conexión y vuelve a abrirla.</p>'});
 // Al volver a la app: trae los datos nuevos y, si la página ha cambiado, la recarga una vez
-let visto=Date.now();const alDia=async()=>{try{const f=(await fetch('./',{method:'HEAD',cache:'no-cache'})).headers.get('last-modified');if(f&&new Date(f)-new Date(document.lastModified)>1500&&!$('error').open&&sessionStorage.getItem('recarga')!==f){sessionStorage.setItem('recarga',f);location.reload()}}catch(_){}};alDia();
-const vuelve=()=>{if(document.visibilityState!=='visible'||Date.now()-visto<30000)return;visto=Date.now();carga().catch(()=>{});alDia()};
+let visto=Date.now();const alDia=async()=>{try{const f=(await fetch('./',{method:'HEAD',cache:'no-cache'})).headers.get('last-modified');if(f&&new Date(f)-new Date(document.lastModified)>1500&&!$('error').open&&sessionStorage.getItem('recarga')!==f){sessionStorage.setItem('recarga',f);sessionStorage.setItem('sigue',JSON.stringify([vista,zona,$('tema').value,q]));location.reload()}}catch(_){}};alDia();
+// Si vuelve tras más de una hora, empieza de nuevo en Calendario y sin filtros
+let fuera=0;const vuelve=()=>{if(document.visibilityState!=='visible'){fuera=Date.now();return}
+ if(fuera&&Date.now()-fuera>36e5&&!$('error').open){vista='eventos';zona=q=$('q').value=$('tema').value='';abierto.clear();for(const d of document.querySelectorAll('.pn'))d.open=false;pinta();scrollTo(0,0)}fuera=0;
+ if(Date.now()-visto<30000)return;visto=Date.now();carga().catch(()=>{});alDia()};
 document.addEventListener('visibilitychange',vuelve);addEventListener('pageshow',e=>{if(e.persisted)vuelve()});
 if(!navigator.standalone&&!esAn)dl={save:({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/calendar'}));a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}};
 
