@@ -10,15 +10,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:candanchu-inscripcion-20261230@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Cierra la inscripción: VIII Curso de Fisiopatología del Sueño
 DESCRIPTION:VIII Curso de Fisiopatología del Sueño\nGratis para socios de
-  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Dentro
-  de la XLII Reunión Neurofisiológica de Invierno.\nConfirma siempre en l
- a web oficial: https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-s
- ueno-edicion-2027.html
+  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Si te 
+ admiten\, hay que reservar el hotel en una semana. Dentro de la XLII Reuni
+ ón Neurofisiológica de Invierno.\nConfirma siempre en la web oficial: ht
+ tps://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion-2027
+ .html
 URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
  -2027.html
 TRANSP:TRANSPARENT
@@ -38,15 +39,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:candanchu@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270131
 SUMMARY:VIII Curso de Fisiopatología del Sueño
 DESCRIPTION:VIII Curso de Fisiopatología del Sueño\nGratis para socios de
-  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Dentro
-  de la XLII Reunión Neurofisiológica de Invierno.\nConfirma siempre en l
- a web oficial: https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-s
- ueno-edicion-2027.html
+  la SENFC\; 30 € no socios\nSolo 20 plazas: puede cerrarse antes. Si te 
+ admiten\, hay que reservar el hotel en una semana. Dentro de la XLII Reuni
+ ón Neurofisiológica de Invierno.\nConfirma siempre en la web oficial: ht
+ tps://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion-2027
+ .html
 URL:https://elcursodesueno.blogspot.com/2026/09/viii-curso-de-sueno-edicion
  -2027.html
 TRANSP:TRANSPARENT
@@ -54,7 +56,7 @@ LOCATION:Candanchú (Huesca)
 END:VEVENT
 BEGIN:VEVENT
 UID:ses-inscripcion-20270115@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Termina la inscripción anticipada: XXXV Reunión Anual de la Socie
@@ -80,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ses-inscripcion-20270217@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Inscripción obligatoria si presentas trabajo: XXXV Reunión Anual 
@@ -106,7 +108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ses@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270307
 SUMMARY:XXXV Reunión Anual de la Sociedad Española de Sueño
@@ -119,7 +121,7 @@ LOCATION:Logroño
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-abre-20270131@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Se abre la inscripción: ECCN 2027\, Congreso Europeo de Neurofisio
@@ -147,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-abre-20270201@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Se abre el envío de resúmenes: ECCN 2027\, Congreso Europeo de Ne
@@ -175,7 +177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-resumen-20270401@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Cierra el envío de resúmenes: ECCN 2027\, Congreso Europeo de Neu
@@ -203,7 +205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn-inscripcion-20270719@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:Termina la inscripción anticipada: ECCN 2027\, Congreso Europeo de
@@ -231,7 +233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eccn@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271023
 SUMMARY:ECCN 2027\, Congreso Europeo de Neurofisiología Clínica
@@ -246,7 +248,7 @@ LOCATION:Málaga\, Palacio de Ferias y Congresos
 END:VEVENT
 BEGIN:VEVENT
 UID:vision@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:XV Curso de Electrofisiología de la Visión
@@ -259,7 +261,7 @@ LOCATION:Hospital de Manises (Valencia)
 END:VEVENT
 BEGIN:VEVENT
 UID:epiped@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:X Curso Internacional de Epilepsia en la Edad Pediátrica (SENEP)
@@ -273,7 +275,7 @@ LOCATION:Barcelona y en línea
 END:VEVENT
 BEGIN:VEVENT
 UID:ninojesus@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270424
 SUMMARY:Jornada Sueño y Epilepsia en Población Infantil
@@ -287,7 +289,7 @@ LOCATION:Hospital Niño Jesús\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:criticos@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270522
 SUMMARY:2.º Curso de EEG en Pacientes Críticos
@@ -301,7 +303,7 @@ LOCATION:Hospital Ramón y Cajal\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:senep-resumen-20270210@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Cierra el envío de comunicaciones: XLIX Reunión Anual de la SENEP
@@ -326,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:senep-inscripcion-20270228@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Termina la inscripción reducida: XLIX Reunión Anual de la SENEP (
@@ -351,7 +353,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:senep@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270606
 SUMMARY:XLIX Reunión Anual de la SENEP (neurología pediátrica)
@@ -363,7 +365,7 @@ LOCATION:Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:epns-inscripcion-20270223@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Termina la inscripción anticipada: 17.º Congreso Europeo de Neuro
@@ -389,7 +391,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epns@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270411
 SUMMARY:17.º Congreso Europeo de Neurología Pediátrica (EPNS)
@@ -402,7 +404,7 @@ LOCATION:Barcelona\, CCIB
 END:VEVENT
 BEGIN:VEVENT
 UID:appc27@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20270701
 SUMMARY:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SENFC
@@ -419,7 +421,7 @@ LOCATION:En línea\, aula virtual de la SENFC
 END:VEVENT
 BEGIN:VEVENT
 UID:b-sesint-beca-20270125@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Cierra la solicitud: Ayuda de la SES para investigación e intercam
@@ -444,7 +446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-sesinv-beca-20270125@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Cierra la solicitud: Becas de investigación de la SES
@@ -467,7 +469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b-san-beca-20270501@neurofisioagenda.github.io
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Cierra la solicitud: Beca Teresa García Gómez de la Sociedad Anda
