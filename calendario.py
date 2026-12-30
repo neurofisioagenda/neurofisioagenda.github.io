@@ -20,6 +20,30 @@ def vev(uid,ini,fin,tit,e,alarmas):
     return L+['END:VEVENT']
 P=[('-P6DT15H',7),('-PT15H',1)]
 # Pocos avisos: una semana antes de cada plazo; el de España, también el día antes. Los congresos en sí no avisan
+# Novedades: un solo aviso por semana, el miércoles a las 9:00, con lo que lleve «alta» y tenga fecha confirmada
+MES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+dm=lambda x:f'{x.day} de {MES[x.month-1]}'
+def cuando(e):
+    if e.get('cuando'):return e['cuando']
+    if e['ini']:
+        a,b=(d.date.fromisoformat(x) for x in(e['ini'],e['fin'] or e['ini']))
+        return dm(a) if a==b else f'{a.day}–{dm(b)}' if a.month==b.month else f'{dm(a)} – {dm(b)}'
+    p=min(e['plazos'],key=lambda p:p['fecha']);return f"{p['texto']}: {dm(d.date.fromisoformat(p['fecha']))}"
+def miercoles(alta):
+    x=d.date.fromisoformat(alta)+d.timedelta(2);return x+d.timedelta((2-x.weekday())%7)
+def novedades(evs):
+    G={}
+    for e in evs:
+        if e.get('alta') and (e['ini'] or e['plazos']) and (d.date.fromisoformat(J['revisado'])-d.date.fromisoformat(e['alta'])).days<=14:G.setdefault(miercoles(e['alta']),[]).append(e)
+    L=[]
+    for dia,g in sorted(G.items()):
+        nb=sum(e.get('tipo')=='beca' for e in g);ne=len(g)-nb
+        n=lambda k,s:f"{k} {s}{'' if k==1 else 's'}"
+        tit=f"Nuevo en la agenda: {g[0]['nombre']}, {cuando(g[0])}" if len(g)==1 else 'Nuevo en la agenda: '+' y '.join(x for x in(ne and n(ne,'evento'),nb and n(nb,'beca')) if x)
+        des='\n\n'.join(f"{e['nombre']}\n{cuando(e)}\n{e['url']}" for e in g)+'\n\nConfirma siempre en la web oficial.'
+        s=dia.isoformat()
+        L+=['BEGIN:VEVENT',f'UID:novedades-{f(s)}@neurofisioagenda.github.io',f'DTSTAMP:{f(J["revisado"])}T000000Z',f'DTSTART;VALUE=DATE:{f(s)}',f'DTEND;VALUE=DATE:{sig(s)}','SUMMARY:'+esc(tit),'DESCRIPTION:'+esc(des),'URL:https://neurofisioagenda.github.io/','TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(tit),'TRIGGER:PT9H','END:VALARM','END:VEVENT']
+    return L
 def cal(fich,nombre,evs,avisos):
     L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Neurofisio Agenda//ES','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:'+nombre,'NAME:'+nombre,'X-WR-TIMEZONE:Europe/Madrid','REFRESH-INTERVAL;VALUE=DURATION:P1D','X-PUBLISHED-TTL:P1D']
     n=0
@@ -29,6 +53,7 @@ def cal(fich,nombre,evs,avisos):
             L+=vev(f"{e['id']}-{p['tipo']}-{f(p['fecha'])}",p['fecha'],p['fecha'],f"{p['texto']}: {e['nombre']}",e,avisos);n+=1
         if e['ini'] and (e['fin'] or e['ini'])>=J['revisado']:
             L+=vev(e['id'],e['ini'],e['fin'] or e['ini'],e['nombre'],e,[]);n+=1
+    v=novedades(evs);L+=v;n+=v.count('BEGIN:VEVENT')
     open(fich,'w',encoding='utf-8',newline='').write('\r\n'.join(map(corta,L+['END:VCALENDAR']))+'\r\n');print(fich,n)
 cal('agenda.ics','Neurofisio Agenda 2027',J['eventos'],P[:1])
 cal('espana.ics','Neurofisio Agenda 2027 (España)',[e for e in J['eventos'] if e['zona']=='España'],P)
