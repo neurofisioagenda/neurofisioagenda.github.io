@@ -1167,22 +1167,6 @@ TRANSP:TRANSPARENT
 LOCATION:Baltimore\, Estados Unidos
 END:VEVENT
 BEGIN:VEVENT
-UID:appc27@neurofisioagenda.github.io
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20270701
-SUMMARY:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SENFC
-DESCRIPTION:A Propósito de un Caso (APPC 26-27)\, curso en línea de la SE
- NFC\nResidentes: 50 € socios de la SENFC\, 110 € no socios. Especialis
- tas: 90 € socios\, 380 € no socios\nUn caso clínico nuevo cada semana
- \, con debate. Para residentes y especialistas. Ya está en marcha: consul
- ta en la web de la SENFC si aún puedes inscribirte.\nConfirma siempre en 
- la web oficial: https://neurofisiologia.com.es/aula-virtual-model/
-URL:https://neurofisiologia.com.es/aula-virtual-model/
-TRANSP:TRANSPARENT
-LOCATION:En línea\, aula virtual de la SENFC
-END:VEVENT
-BEGIN:VEVENT
 UID:b-ifcn-beca-20270301@neurofisioagenda.github.io
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270301

@@ -52,7 +52,12 @@ def cal(fich,nombre,evs,avisos):
             if p['fecha']<J['revisado'] :continue
             L+=vev(f"{e['id']}-{p['tipo']}-{f(p['fecha'])}",p['fecha'],p['fecha'],f"{p['texto']}: {e['nombre']}",e,avisos);n+=1
         if e['ini'] and (e['fin'] or e['ini'])>=J['revisado']:
-            L+=vev(e['id'],e['ini'],e['fin'] or e['ini'],e['nombre'],e,[]);n+=1
+            fin=e['fin'] or e['ini'];tit=e['nombre']
+            # Los cursos de más de 14 días llenarían el calendario: solo se marca el día en que empiezan
+            if (d.date.fromisoformat(fin)-d.date.fromisoformat(e['ini'])).days>14:
+                if e['ini']<J['revisado']:continue
+                fin=e['ini'];tit='Empieza: '+tit
+            L+=vev(e['id'],e['ini'],fin,tit,e,[]);n+=1
     v=novedades(evs);L+=v;n+=v.count('BEGIN:VEVENT')
     open(fich,'w',encoding='utf-8',newline='').write('\r\n'.join(map(corta,L+['END:VCALENDAR']))+'\r\n');print(fich,n)
 cal('agenda.ics','Neurofisio Agenda 2027',J['eventos'],P[:1])
